@@ -1,7 +1,7 @@
-
 def sum_delitelei(n, d=1):
     if d>(n/2):
         return 0
+    
     if n%d==0:
       return d + sum_delitelei(n, d + 1)
     else:
