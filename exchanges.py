@@ -1,0 +1,3 @@
+def permutations(a)
+     result = []
+     
