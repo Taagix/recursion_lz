@@ -1,3 +1,1 @@
-def permutations(a)
-     result = []
-     
+вуа
